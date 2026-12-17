@@ -1,5 +1,5 @@
 def welcome():
   return "Hello Thejus! Welcome to devopsCI/CD"
 
-if _name_=="_main_":
+if __name__=="__main__":
   print(welcome())
