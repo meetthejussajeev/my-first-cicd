@@ -1,5 +1,5 @@
 def welcome():
-  return "Hello Thejus! Welcome to devopsCI/CD"
+  return "Hello! This is from Git feature branch"
 
 if __name__=="__main__":
   print(welcome())
