@@ -1,0 +1,27 @@
+name: Pull and Run Docker Image
+on:
+  workflow_dispatch: 
+
+permissions: 
+  contents: read
+  packages: read
+
+jobs:
+  docker-pull:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Login to GHCR
+        uses: docker/login-action@v3
+        with:
+          registry: ghcr.io
+          username: ${{ github:actor}}
+          password: ${{ secrets.GITHUB_TOKEN}}
+
+      - name: Pull Docker Image
+        run: docker pull ghcr.io/meetthejussajeev/my-first-cicd:latest
+
+      - name: Run Docker Container
+        run: docker run --rm ghcr.io/meetthejussajeev/my-first-cicd:latest
+        
+  
