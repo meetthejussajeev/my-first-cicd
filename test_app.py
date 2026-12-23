@@ -1,4 +1,4 @@
 from app import welcome
 
 def test_welcome():
-  assert welcome() == "Hello Thejus! Welcome to devopsCI/CD"
+  assert welcome() == "Hello! This is from Git feature branch"
