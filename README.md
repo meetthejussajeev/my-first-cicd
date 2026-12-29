@@ -17,3 +17,11 @@ First cicd learning project
 3.Docker builds the application image
 4.The image is published to GHCR
 5.Another workflow runs and pulls image
+
+## Git Branching Practice
+This project demonstrates:
+-creating feature branches
+-commiting changes locally
+-pushing branches to github
+-creating pull requests
+-merging changes into main
